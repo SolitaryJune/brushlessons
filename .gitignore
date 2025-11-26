@@ -1,12 +1,45 @@
-# exclude exe
-*.exe
-assets/*
-./ip.txt
-./logo.txt
-./.idea/*
-config.yaml
-.idea
-face/*
-ip.txt
-/*.h
-/*.so
+```
+# Dependencies
+go.mod
+go.sum
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.DS_Store
+Thumbs.db
+```
