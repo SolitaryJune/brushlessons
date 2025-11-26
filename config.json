@@ -1,0 +1,16 @@
+{
+  "platforms": [
+    {
+      "type": "XUEXITONG",
+      "url": "",
+      "account": "your_chaoxing_account",
+      "password": "your_chaoxing_password"
+    },
+    {
+      "type": "YINGHUA",
+      "url": "https://yinghua.example.com",
+      "account": "your_yinghua_account",
+      "password": "your_yinghua_password"
+    }
+  ]
+}
