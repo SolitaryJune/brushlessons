@@ -1,45 +1,67 @@
 ```
-# Dependencies
-go.mod
-go.sum
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Logs and temp files
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+.ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
 *.log
-*.tmp
 
-# Environment
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# Build artifacts
-build/
-dist/
-target/
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Pytest
+.pytest_cache/
+
+# Distribution / packaging
 .Python
 env/
 venv/
+ENV/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.DS_Store
-Thumbs.db
+.env/
+.ENV/
 ```
